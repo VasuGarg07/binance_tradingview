@@ -17,7 +17,6 @@ Open http://localhost:5173
 
 - React + Vite
 - [lightweight-charts v5](https://github.com/tradingview/lightweight-charts)
-- [Binance Public API](https://binance-docs.github.io/apidocs/spot/en/)
 
 ## Features
 
@@ -29,8 +28,7 @@ Open http://localhost:5173
 
 ## Sources & References
 
-- [Binance REST API docs](https://binance-docs.github.io/apidocs/spot/en/#kline-candlestick-data)
-- [Binance WebSocket streams](https://binance-docs.github.io/apidocs/spot/en/#websocket-market-streams)
+- [Binance REST API docs](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Kline-Candlestick-Data)
+- [Binance WebSocket streams](https://developers.binance.com/docs/binance-spot-api-docs/web-socket-streams)
 - [lightweight-charts v5 docs](https://tradingview.github.io/lightweight-charts/docs)
-- [lightweight-charts v4 → v5 migration guide](https://tradingview.github.io/lightweight-charts/docs/migrations/from-v4-to-v5)
 - [React hooks docs](https://react.dev/reference/react)
