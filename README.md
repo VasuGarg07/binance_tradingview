@@ -5,7 +5,8 @@ Real-time crypto candlestick chart with live watchlist.
 ## Setup
 
 ```bash
-git clone 
+git clone https://github.com/VasuGarg07/binance_tradingview.git
+cd tradingView
 npm install
 npm run dev
 ```
